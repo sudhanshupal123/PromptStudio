@@ -275,7 +275,7 @@ nav {
 
 .humburderClose,
 .humburderOpen {
-    margin-right:10px;
+    margin-right: 10px;
     font-size: 1rem;
     color: var(--text);
     background: transparent;
@@ -407,7 +407,7 @@ main {
 .hero-title {
     font-weight: 900;
     font-size: clamp(1rem, 6vw, 8rem);
-    line-height:1;
+    line-height: 1;
     margin-bottom: 1.5rem;
     margin-top: clamp(0.2rem, 2vh, 1rem);
     color: var(--text);
@@ -1116,6 +1116,294 @@ footer {
     font-size: clamp(0.2rem, 3vw, 1rem);
 }
 
+
+/* ===== AI PLATFORMS SECTION ===== */
+
+#Ai-platforms {
+    width: 100dvw;
+    height: 100%;
+    background: var(--bg2);
+    position: relative;
+    border-top: 1px solid var(--border);
+    overflow: hidden;
+}
+
+/* Hero Area */
+.ai-platforms-hero {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    overflow: hidden;
+    padding: 3rem 3rem 2rem 3rem;
+    background: transparent;
+}
+
+/* Big decorative background face — pure CSS illustration */
+.ai-platforms-hero-img {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 55%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 0;
+    overflow: hidden;
+}
+
+.ai-platforms-heroimg {
+   width: 100%;
+   height:auto;
+}
+
+/* Content Left Side */
+.ai-platforms-content {
+    position: relative;
+    z-index: 3;
+    max-width: 45%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.ai-platforms-title {
+    font-size: clamp(3rem, 9vw, 7rem);
+    font-weight: 900;
+    color: var(--text);
+    line-height: 1;
+    letter-spacing: -1px;
+    margin-bottom: 0.2rem;
+    width: 100%;
+}
+
+.ai-platforms-subtitle {
+    font-size: clamp(1.5rem, 4vw, 3.2rem);
+    font-weight: 800;
+    color: var(--text-muted);
+    line-height: 1.1;
+}
+
+.ai-platforms-future {
+    color: var(--accent, #7b5cff);
+    -webkit-text-fill-color: var(--accent, #7b5cff);
+    font-style: normal;
+}
+
+.ai-platforms-desc {
+    font-size: clamp(0.65rem, 1.3vw, 0.95rem);
+    color: var(--text-faint);
+    line-height: 1.6;
+    font-weight: 400;
+    margin-top: 0.4rem;
+}
+
+/* Pill Buttons */
+.ai-platforms-buttons {
+    display: flex;
+    gap: 1rem;
+    margin-top: 0.8rem;
+    flex-wrap: wrap;
+}
+
+.ai-platforms-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 8px;
+    padding: 0.5rem 0.9rem;
+    cursor: pointer;
+    transition: background 0.2s, border-color 0.2s;
+    backdrop-filter: blur(6px);
+    width: 100px;
+}
+
+.ai-platforms-btn img {
+    width: 100%;
+}
+
+.ai-platforms-btn:hover {
+    background: rgba(255, 255, 255, 0.13);
+    border-color: rgba(255, 255, 255, 0.35);
+
+}
+
+
+/* ===== GALLERY STRIP ===== */
+
+.ai-platforms-gallery {
+    width: 100%;
+    background: transparent;
+    position: relative;
+}
+
+.ai-gallery-track {
+    display: flex;
+    width: 100%;
+    gap: 1rem;
+    padding: 1rem;
+    overflow-x: scroll;
+}
+
+.ai-gallery-track::-webkit-scrollbar {
+    width:0px;
+    height: 0px;
+}
+
+.ai-gallery-item {
+    width: 250px;
+    position: relative;
+    aspect-ratio: 4/4;
+    border-radius: 5px;
+}
+
+.ai-gallery-placeholder {
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.35s ease;
+    aspect-ratio: 4/5;
+}
+
+.ai-gallery-inner-img {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    transition: transform 0.35s ease;
+}
+
+/* Individual gallery slot colors (placeholder art matching image) */
+.ai-img-woman-leaves {
+    background:
+        radial-gradient(ellipse at 55% 30%, #c8906a 0%, #8a4820 30%, #3a1808 70%, #1a0a04 100%),
+        radial-gradient(ellipse at 20% 20%, #e0582a 0%, transparent 40%),
+        radial-gradient(ellipse at 80% 10%, #d08020 0%, transparent 35%),
+        radial-gradient(ellipse at 10% 80%, #8a2010 0%, transparent 40%);
+    background-blend-mode: screen, normal, normal, normal;
+}
+
+.ai-img-astronaut {
+    background:
+        radial-gradient(ellipse at 50% 60%, #c8701a 0%, #6a3808 35%, #1e0e04 70%, #0a0804 100%),
+        radial-gradient(ellipse at 30% 70%, #d09040 0%, transparent 40%),
+        radial-gradient(ellipse at 70% 30%, #2a4010 0%, transparent 40%);
+    background-blend-mode: screen, normal, normal;
+}
+
+.ai-img-balloon {
+    background:
+        radial-gradient(ellipse at 50% 40%, #48a858 0%, #206030 30%, #0a2010 60%, #060c08 100%),
+        radial-gradient(ellipse at 50% 70%, #3a7840 0%, transparent 40%),
+        radial-gradient(ellipse at 30% 20%, #60c870 0%, transparent 30%);
+    background-blend-mode: screen, normal, normal;
+}
+
+.ai-img-cat {
+    background:
+        radial-gradient(ellipse at 50% 40%, #d08840 0%, #a05820 30%, #503010 60%, #200c04 100%),
+        radial-gradient(ellipse at 20% 60%, #c07030 0%, transparent 40%),
+        radial-gradient(ellipse at 70% 20%, #e09848 0%, transparent 30%);
+    background-blend-mode: screen, normal, normal;
+}
+
+.ai-img-kids {
+    background:
+        radial-gradient(ellipse at 55% 45%, #d08858 0%, #c06030 30%, #702018 60%, #200804 100%),
+        radial-gradient(ellipse at 30% 30%, #d87840 0%, transparent 40%),
+        radial-gradient(ellipse at 70% 70%, #e8a060 0%, transparent 30%);
+    background-blend-mode: screen, normal, normal;
+}
+
+/* Gallery Dots */
+.ai-gallery-dots {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    padding: 0.75rem 0 0.5rem;
+}
+
+.ai-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.25);
+    display: inline-block;
+    transition: background 0.3s;
+}
+
+.ai-dot.active {
+    background: rgba(255, 255, 255, 0.75);
+    width: 9px;
+    height: 9px;
+}
+
+/* ===== RESPONSIVE — AI PLATFORMS ===== */
+@media (max-width: 1024px) {
+    .ai-platforms-content {
+        max-width: 55%;
+    }
+
+    .ai-platforms-title {
+        font-size: clamp(2rem, 6vw, 4.5rem);
+    }
+
+    .ai-platforms-subtitle {
+        font-size: clamp(1.2rem, 3.5vw, 2.5rem);
+    }
+}
+
+@media (max-width: 786px) {
+    .ai-platforms-hero {
+        min-height: 60vh;
+        padding: 2.5rem 2rem 1.5rem 2rem;
+    }
+
+    .ai-platforms-content {
+        max-width: 70%;
+    }
+
+    .ai-platforms-hero-img {
+        width: 50%;
+        opacity: 0.7;
+    }
+
+    .ai-gallery-item {
+        max-height: 180px;
+    }
+}
+
+@media (max-width: 540px) {
+    .ai-platforms-hero {
+        padding: 2rem 1.2rem 1.2rem 1.2rem;
+        min-height: 55vh;
+    }
+
+    .ai-platforms-content {
+        max-width: 80%;
+    }
+
+    .ai-platforms-hero-img {
+        width: 50%;
+        opacity: 0.5;
+    }
+
+    .ai-platforms-title {
+        font-size: 2rem;
+    }
+
+    .ai-platforms-subtitle {
+        font-size: 1.3rem;
+    }
+
+    .ai-gallery-item {
+        max-height: 130px;
+    }
+
+    .ai-platforms-buttons {
+        gap: 0.6rem;
+    }
+}
 
 /* Resposive design */
 
